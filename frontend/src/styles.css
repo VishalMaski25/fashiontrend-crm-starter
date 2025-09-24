@@ -1,0 +1,10 @@
+:root{--bg:#f7fafc;--card:#fff}
+body{font-family:Inter, system-ui, Arial; margin:0; background:var(--bg); color:#111}
+.app{display:flex;min-height:100vh}
+.sidebar{width:220px;background:var(--card);padding:20px;border-right:1px solid #e6e6e6}
+.sidebar h2{margin:0 0 12px 0}
+.sidebar nav a{display:block;color:#0366d6;text-decoration:none;margin:6px 0}
+.main{flex:1;padding:20px}
+.card{background:var(--card);padding:12px;border-radius:8px;border:1px solid #eee}
+.muted{color:#6b7280}
+button{background:#0366d6;color:white;border:none;padding:6px 10px;border-radius:6px;cursor:pointer}
